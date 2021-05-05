@@ -1,4 +1,4 @@
-# Initial creation :
+# Initial creation
 
 The original/commented files are inside the docs/synoextjsdocs-source.tar.gz file.
 JSduck is required to generate the documentation
@@ -14,7 +14,7 @@ To generate the apps documentation, the steps are as below :
 - jsduck 3rdparty/ modules/ --output docs --welcome=welcome_page.html --guides=guides.json
 
 
-# How the documentation is enriched :
+# How the documentation is enriched
 
 The steps to enrich the API documentation is as below : 
 - If possible, before enriching the documentation, the SimpleExtJSApp application will be updated to contain the additional GUI component
