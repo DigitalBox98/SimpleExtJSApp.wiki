@@ -4,5 +4,5 @@ The aim of SimpleExtJSApp is to demonstrate the usage of the DSM framework based
 
 You can check :
 - [Synology DSM info](Synology-DSM-info)
-- How the documentation is generated
+- [How the documentation is generated](How-the-documentation-is-generated)
 - The documentation progress status
