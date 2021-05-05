@@ -1,4 +1,4 @@
-The Synology DSM client part is based on ExtJS 3.4 library <br><br>
+The Synology DSM client part is based on ExtJS 3.4 library <br>
 
 Below is the location of each part of the DSM client framework :<br> 
 
