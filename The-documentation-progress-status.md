@@ -238,13 +238,13 @@
 | FileBrowser | :ok: |
 | FileTaskMonitor | :ok: |
 | Git | :ok: |
-| HybridShare |  |
-| HyperBackup |  |
-| LogCenter |  |
-| MariaDB10 |  |
-| OAuthService |  |
-| ScsiTarget |  |
-| SecureSignIn |  |
+| HybridShare | :ok: |
+| HyperBackup | :ok: |
+| LogCenter | :ok: |
+| MariaDB10 | :ok: |
+| OAuthService | :ok: |
+| ScsiTarget | :ok: |
+| SecureSignIn | :ok: |
 | SMBService |  |
 | Spreadsheet |  |
 | SynoFinder |  |
