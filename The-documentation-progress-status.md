@@ -184,7 +184,6 @@
 | ClipBoardJS |  |
 | ConfigBackup |  |
 | DiskMessageHandler |  |  
-| DSMMobile |  |  
 | DSMNotify |  |  
 | DSMUpdateNotify |  |  
 | Echarts |  |  
