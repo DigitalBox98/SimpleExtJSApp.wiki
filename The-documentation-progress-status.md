@@ -183,7 +183,6 @@
 | Chooser |  |
 | ClipBoardJS |  |
 | ConfigBackup |  |
-| DataDrivenDocuments |  |  
 | DisableAdminNotification |  |  
 | DiskMessageHandler |  |  
 | DSMMobile |  |  
