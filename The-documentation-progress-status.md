@@ -243,7 +243,6 @@
 | LogCenter |  |
 | MariaDB10 |  |
 | OAuthService |  |
-| PlexMediaServer |  |
 | ScsiTarget |  |
 | SecureSignIn |  |
 | SMBService |  |
