@@ -179,19 +179,19 @@
 | AppNotify | :ok: |
 | AudioPlayer | :ok: |
 | BackgroundTaskMonitor | :ok: |
-| BandwidthControl |  |
-| Chooser |  |
-| ClipBoardJS |  |
-| ConfigBackup |  |
-| DiskMessageHandler |  |  
-| DSMNotify |  |  
-| DSMUpdateNotify |  |  
-| ExternalDevices |  |  
-| FileChooser |  |  
-| FileChooserV6 |  |  
-| FileSharing |  |  
-| HelpBrowser |  |  
-| HotkeyManager |  |  
+| BandwidthControl | :ok: |
+| Chooser | :ok: |
+| ClipBoardJS | :ok: |
+| ConfigBackup | :ok: |
+| DiskMessageHandler | :ok: |  
+| DSMNotify | :ok: |  
+| DSMUpdateNotify | :ok: |  
+| ExternalDevices | :ok: |  
+| FileChooser | :ok: |  
+| FileChooserV6 | :ok: |  
+| FileSharing | :ok: |  
+| HelpBrowser |:ok:  |  
+| HotkeyManager | :ok: |  
 | Indexer |  |  
 | LegacyApps |  |  
 | LogCenter |  |  
