@@ -192,7 +192,6 @@
 | DSMUpdateNotify |  |  
 | Echarts |  |  
 | ExternalDevices |  |  
-| FileBrowser |  |  
 | FileChooser |  |  
 | FileChooserV6 |  |  
 | FileSharing |  |  
