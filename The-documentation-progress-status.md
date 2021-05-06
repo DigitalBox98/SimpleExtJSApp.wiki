@@ -107,7 +107,9 @@ The below status indicates the JS source is accessible for a GUI component or ap
 | Ext.data.JsonP |  |
 | SYNO.API.CompoundReader |  |
 | SYNO.API.InfoObject |  |
+| SYNO.API.JsonStore |  |
 | SYNO.API.QueryAPI |  |
+| SYNO.API.Store |  |
 | SYNO.SDS.AboutWindow |  |
 | SYNO.SDS.AbstractWindow | :ok:  |
 | SYNO.SDS.AppInstance | :ok:  |
