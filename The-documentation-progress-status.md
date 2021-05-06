@@ -186,7 +186,6 @@
 | DiskMessageHandler |  |  
 | DSMNotify |  |  
 | DSMUpdateNotify |  |  
-| Echarts |  |  
 | ExternalDevices |  |  
 | FileChooser |  |  
 | FileChooserV6 |  |  
