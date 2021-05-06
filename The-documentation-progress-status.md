@@ -99,7 +99,7 @@ The below status indicates the JS source is accessible for a GUI component or ap
 | SYNO.ux.plugin.GroupHeaderGrid |  |
 | SYNO.ux.plugin.StyledGrid |  |
 
-<br>
+
 - SDS part : <br><br>
 
 | Component | Documentation |
