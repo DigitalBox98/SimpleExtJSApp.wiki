@@ -2,7 +2,7 @@
 
 # Documentation progress
 
-<br>
+The below status indicates the JS source is accessible for a GUI component or application : <br>
 - UX part :<br><br>
 
 | Widget | Documentation |
