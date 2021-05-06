@@ -180,7 +180,6 @@
 | AudioPlayer | :ok: |
 | BackgroundTaskMonitor | :ok: |
 | BandwidthControl |  |
-| C3 |  |
 | Chooser |  |
 | ClipBoardJS |  |
 | ConfigBackup |  |
