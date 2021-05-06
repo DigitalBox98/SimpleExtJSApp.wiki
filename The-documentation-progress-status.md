@@ -127,7 +127,7 @@ The below status indicates the JS source is accessible for a GUI component or ap
 | SYNO.SDS.IconBadge |  |
 | SYNO.SDS.JSLoader |  |
 | SYNO.SDS.MessageBoxV5 |  |
-| SYNO.SDS.ModalWindow |  |
+| SYNO.SDS.ModalWindow | :ok: |
 | SYNO.SDS.RebootPowerOff.Window |  |
 | SYNO.SDS.SearchResultPanel |  |
 | SYNO.SDS.ToastBox |  |
