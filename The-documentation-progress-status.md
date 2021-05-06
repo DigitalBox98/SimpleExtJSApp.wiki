@@ -170,7 +170,7 @@ The below status indicates the JS source is accessible for a GUI component or ap
 | SYNO.ux.PasswordField |  |
 | SYNO.ux.StorageComboBox |  |
 
-<br>
+
 - modules part : <br><br>
 
 | Application | Documentation |
@@ -224,7 +224,7 @@ The below status indicates the JS source is accessible for a GUI component or ap
 | WelcomeApp |  |  
 | Widgets | :ok: |
 
-<br>
+
 - 3rdparty part : <br><br>
 
 | Application | Documentation |
