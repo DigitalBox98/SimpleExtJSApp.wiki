@@ -183,7 +183,6 @@
 | Chooser |  |
 | ClipBoardJS |  |
 | ConfigBackup |  |
-| DisableAdminNotification |  |  
 | DiskMessageHandler |  |  
 | DSMMobile |  |  
 | DSMNotify |  |  
