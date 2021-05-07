@@ -83,16 +83,6 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.ux.TriModeCheckbox |  |
 | SYNO.ux.WhiteQuickTip |  |
 | SYNO.ux.WhiteTipIcon |  |
-| SYNO.ux._ButtonARIA |  |
-| SYNO.ux._CheckboxARIA |  |
-| SYNO.ux._ComboboxARIA |  |
-| SYNO.ux._ComponentARIA |  |
-| SYNO.ux._DataViewARIA |  |
-| SYNO.ux._GridPanelARIA |  |
-| SYNO.ux._MenuARIA |  |
-| SYNO.ux._SliderARIA |  |
-| SYNO.ux._TabPanelARIA |  |
-| SYNO.ux._TreePanelARIA |  |
 | SYNO.ux.data.TreeReader |  |
 | SYNO.ux.grid.GridView.SplitDragZone |  |
 | SYNO.ux.plugin.GroupHeaderGrid |  |
