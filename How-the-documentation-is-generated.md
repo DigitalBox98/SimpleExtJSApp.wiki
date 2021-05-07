@@ -8,11 +8,6 @@ To generate the documentation, the steps are quite simple :
 - cd SynoExtJSDocs
 - jsduck syno/ --output docs --welcome=welcome_page.html --guides=guides.json
 
-To generate the apps documentation, the steps are as below :
-- tar -xvf synoappsdocs-source.tar.gz
-- cd SynoApps
-- jsduck 3rdparty/ modules/ --output docs --welcome=welcome_page.html --guides=guides.json
-
 
 # How the documentation is enriched
 
