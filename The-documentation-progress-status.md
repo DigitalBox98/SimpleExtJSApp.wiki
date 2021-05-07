@@ -207,21 +207,21 @@ The below status indicates the JS source is accessible for a GUI component or ap
 | ResetAdminApp | :ok: |  
 | ResourceMonitor | :ok: |  
 | SecurityScan | :ok: |  
-| Share |  |  
-| SharingManager |  |  
-| StorageManager |  |  
-| SupportForm |  |  
-| SynologyAccount |  |  
+| Share | :ok: |  
+| SharingManager | :ok: |  
+| StorageManager | :ok: |  
+| SupportForm | :ok: |  
+| SynologyAccount | :ok: |  
 | SystemInfoApp | :ok: |  
-| SystemStatusChecker |  |  
-| TaskSchedulerUtils |  |  
-| TaskSchedulerWidget |  |  
-| ThumbConvertProgress |  |  
-| TinyMCE |  |  
-| UpdateMaskApp |  |  
-| Utils |  |  
-| VideoPlayer2 |  |  
-| WelcomeApp |  |  
+| SystemStatusChecker | :ok: |  
+| TaskSchedulerUtils | :ok: |  
+| TaskSchedulerWidget | :ok: |  
+| ThumbConvertProgress | :ok: |  
+| TinyMCE | :ok: |  
+| UpdateMaskApp | :ok: |  
+| Utils | :ok: |  
+| VideoPlayer2 | :ok: |  
+| WelcomeApp | :ok: |  
 | Widgets | :ok: |
 
 
