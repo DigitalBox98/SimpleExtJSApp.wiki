@@ -2,7 +2,7 @@
 
 # Documentation progress
 
-The below status indicates the JS source is accessible for a GUI component or application : <br>
+The below status indicates the documentation is accessible for a DSM GUI component (extended from ExtJS): <br>
 - UX part :<br><br>
 
 | Widget | Documentation |
