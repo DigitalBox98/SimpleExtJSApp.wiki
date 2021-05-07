@@ -18,18 +18,18 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.ux.DDGridPanel (xtype: "syno_dd_gridpanel") |  |
 | SYNO.ux.DataViewAnimation |  |
 | SYNO.ux.DataViewMask |  |
-| SYNO.ux.DateField (xtype: "syno_datefield") |  |
+| SYNO.ux.DateField (xtype: "syno_datefield") | :ok: |
 | SYNO.ux.DateMenu |  |
 | SYNO.ux.DatePicker |  |
 | SYNO.ux.DateTime.SubMenu (xtype: "syno_datetime_submenu") |  |
-| SYNO.ux.DateTimeField (xtype: "syno_datetimefield") |  |
+| SYNO.ux.DateTimeField (xtype: "syno_datetimefield") | :ok: |
 | SYNO.ux.DateTimeMenu |  |
 | SYNO.ux.DateTimePicker (xtype: "syno_datetimepickerfield") |  |
 | SYNO.ux.DisplayField (xtype: "syno_displayfield") | :ok: |
 | SYNO.ux.EditorGridPanel (xtype: "syno_editorgrid") |  |
 | SYNO.ux.EnableColumn |  |
 | SYNO.ux.ExpandableListView |  |
-| SYNO.ux.FieldSet (xtype: "syno_fieldset") |  |
+| SYNO.ux.FieldSet (xtype: "syno_fieldset") | :ok: |
 | SYNO.ux.FileButton (xtype: "syno_filebutton") |  |
 | SYNO.ux.FixColGrid (xtype: "syno_fixedcolumn_grid") |  |
 | SYNO.ux.FleXcroll.ComboBox | :ok: |
@@ -49,14 +49,14 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.ux.MacTextField (xtype: "syno_mactextfield") |  |
 | SYNO.ux.Menu (xtype: "syno_menu") | :ok: |
 | SYNO.ux.ModuleList (xtype: "syno_modulelist") |  |
-| SYNO.ux.NumberField (xtype: "syno_numberfield") |  |
+| SYNO.ux.NumberField (xtype: "syno_numberfield") | :ok: |
 | SYNO.ux.OperatableListView |  |
 | SYNO.ux.PageLessToolbar (xtype: "syno_pageless") |  |
 | SYNO.ux.PagingToolbar (xtype: "syno_paging") |  |
 | SYNO.ux.PagingToolbar (xtype: "syno_paging") |  |
 | SYNO.ux.Panel (xtype: "syno_panel") |  |
 | SYNO.ux.Radio (xtype: "syno_radio") | :ok: |
-| SYNO.ux.RadioGroup (xtype: "syno_radio") |  |
+| SYNO.ux.RadioGroup (xtype: "syno_radio") | :ok: |
 | SYNO.ux.ScheduleField (xtype: "syno_schedulefield") |  |
 | SYNO.ux.ScheduleSelector |  |
 | SYNO.ux.ScheduleTable |  |
@@ -64,7 +64,7 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.ux.SearchField (xtype: "syno_searchfield")  |  |
 | SYNO.ux.SingleSlider (xtype: "syno_singleslider") |  |
 | SYNO.ux.SliderField (xtype: "syno_sliderfield") |  |
-| SYNO.ux.SplitButton (xtype: "syno_splitbutton") |  |
+| SYNO.ux.SplitButton (xtype: "syno_splitbutton") | :ok: |
 | SYNO.ux.StateButtonGroup (xtype: "syno_statebuttongroup")|  |
 | SYNO.ux.StateButtonGroup |  |
 | SYNO.ux.StatusProxy |  |
