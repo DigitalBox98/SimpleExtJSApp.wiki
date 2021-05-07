@@ -195,8 +195,6 @@ The below status indicates the JS source is accessible for a GUI component or ap
 | HelpBrowser |:ok:  |  
 | HotkeyManager | :ok: |  
 | Indexer |  |  
-| LegacyApps |  |  
-| LogCenter |  |  
 | LoginNotify |  |  
 | MyDSCenter |  |  
 | OTPWizard |  |  
