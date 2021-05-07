@@ -65,7 +65,6 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.ux.SingleSlider (xtype: "syno_singleslider") |  |
 | SYNO.ux.SliderField (xtype: "syno_sliderfield") |  |
 | SYNO.ux.SplitButton (xtype: "syno_splitbutton") |  |
-| SYNO.ux.SplitButton (xtype: "syno_splitbutton") |  |
 | SYNO.ux.StateButtonGroup (xtype: "syno_statebuttongroup")|  |
 | SYNO.ux.StateButtonGroup |  |
 | SYNO.ux.StatusProxy |  |
