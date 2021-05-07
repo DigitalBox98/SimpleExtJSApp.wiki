@@ -7,7 +7,6 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 
 | Widget | Documentation |
 |----------|:-------------:|
-| SYNO.ux.AriaComponent |  |
 | SYNO.ux.BackNextBtnGroup (xtype: "syno_backnextbtngroup") |  |
 | SYNO.ux.Button (xtype: "syno_button") | :ok: |
 | SYNO.ux.Checkbox (xtype: "syno_checkbox") | :ok: |
