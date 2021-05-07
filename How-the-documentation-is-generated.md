@@ -29,8 +29,8 @@ Below is an example of comments added which will be used during the documentatio
 
 ```javascript
 /**
- * @class SYNO.SDS.VideoStation2.AppBackupEdit.Panel
- * @extends SYNO.ux.FormPanel
- * VideoStation backup edit panel class
+ * @class SYNO.SDS.VideoStation.AppInstance
+ * @extends SYNO.SDS.AppInstance
+ * VideoStation application instance class
  *
  */
