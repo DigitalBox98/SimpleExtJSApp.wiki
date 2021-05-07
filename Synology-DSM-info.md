@@ -20,4 +20,4 @@ Usage of ExtJS in DSM : https://github.com/SynoCommunity/spksrc/tree/master/spk/
 Usage of ExtJS + API in DSM : https://github.com/Rutorai/syno-library/wiki <br>
 Application written in ExtJS + NodeJS : https://github.com/filebot/filebot-node <br>
 Tentative to API writing : https://github.com/Rutorai/syno-library/tree/develop/package/ <br>
-SimpleExtJSApp source : https://github.com/DigitalBox98/spksrc/tree/simpleextjsapp/spk/simpleextjsapp/src/app<br>
+SimpleExtJSApp source (simpleextjsapp.js) : https://github.com/DigitalBox98/spksrc/tree/simpleextjsapp/spk/simpleextjsapp/src/app<br>
