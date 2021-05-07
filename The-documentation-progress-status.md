@@ -194,19 +194,19 @@ The below status indicates the JS source is accessible for a GUI component or ap
 | FileSharing | :ok: |  
 | HelpBrowser |:ok:  |  
 | HotkeyManager | :ok: |  
-| LogCenter |  |  
-| LoginNotify |  |  
-| MyDSCenter |  |  
-| OTPWizard |  |  
-| PersonalNotification |  |  
-| PersonalSettings |  |  
-| PhotoViewer |  |  
-| PkgManApp |  |  
-| PollingTask |  |  
-| PortEnable |  |  
-| ResetAdminApp |  |  
-| ResourceMonitor |  |  
-| SecurityScan |  |  
+| LogCenter | :ok: |  
+| LoginNotify | :ok: |  
+| MyDSCenter | :ok: |  
+| OTPWizard | :ok: |  
+| PersonalNotification | :ok: |  
+| PersonalSettings | :ok: |  
+| PhotoViewer | :ok: |  
+| PkgManApp | :ok: |  
+| PollingTask | :ok: |  
+| PortEnable | :ok: |  
+| ResetAdminApp | :ok: |  
+| ResourceMonitor | :ok: |  
+| SecurityScan | :ok: |  
 | Share |  |  
 | SharingManager |  |  
 | StorageManager |  |  
