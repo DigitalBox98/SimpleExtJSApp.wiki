@@ -245,17 +245,17 @@ The below status indicates the JS source is accessible for a GUI component or ap
 | OAuthService | :ok: |
 | ScsiTarget | :ok: |
 | SecureSignIn | :ok: |
-| SMBService |  |
-| Spreadsheet |  |
-| SynoFinder |  |
-| SynologyApplicationService |  |
-| SynologyDrive |  |
-| SynologyDrive-Drive |  |
-| SynologyDrive-ShareSync |  |
-| SynologyPhotos |  |
+| SMBService | :ok: |
+| Spreadsheet | :ok: |
+| SynoFinder | :ok: |
+| SynologyApplicationService | :ok: |
+| SynologyDrive | :ok: |
+| SynologyDrive-Drive | :ok: |
+| SynologyDrive-ShareSync | :ok: |
+| SynologyPhotos | :ok: |
 | TextEditor | :ok: |
 | USBCopy | :ok: |
-| VideoStation |  |
+| VideoStation | :ok: |
 | WebStation | :ok: |
 
 <br>
