@@ -74,7 +74,7 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.ux.TabPanel (xtype: "syno_tabpanel") |  |
 | SYNO.ux.TextArea (xtype: "syno_textarea") | :ok: |
 | SYNO.ux.TextField (xtype: "syno_textfield") | :ok: |
-| SYNO.ux.TextFilter (xtype: "syno_textfilter") |  |
+| SYNO.ux.TextFilter (xtype: "syno_textfilter") | :ok: |
 | SYNO.ux.TimeField (xtype: "syno_timefield") | :ok: |
 | SYNO.ux.TimePickerField (xtype: "syno_timepickerfield") |  |
 | SYNO.ux.Toolbar (xtype: "syno_toolbar") |  |
