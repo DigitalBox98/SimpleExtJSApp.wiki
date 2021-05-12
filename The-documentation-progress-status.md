@@ -95,9 +95,9 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | Ext.data.JsonP |  |
 | SYNO.API.CompoundReader |  |
 | SYNO.API.InfoObject |  |
-| SYNO.API.JsonStore |  |
+| SYNO.API.JsonStore | :ok: |
 | SYNO.API.QueryAPI |  |
-| SYNO.API.Store |  |
+| SYNO.API.Store | :ok: |
 | SYNO.SDS.AboutWindow |  |
 | SYNO.SDS.AbstractWindow | :ok:  |
 | SYNO.SDS.AppInstance | :ok:  |
