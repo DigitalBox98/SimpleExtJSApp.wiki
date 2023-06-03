@@ -1,8 +1,16 @@
+# SimpleExtJSApp client
+
+The SimpleExtJSApp source code is available at :
+https://github.com/DigitalBox98/spksrc/tree/simpleextjsapp/spk/simpleextjsapp/src/app/simpleextjsapp.js<br>
+
+In the "app" folder contains all other files (config, cgi, etc) :
+https://github.com/DigitalBox98/spksrc/tree/simpleextjsapp/spk/simpleextjsapp/src/app/<br>
+
+# DSM client dependencies
+
 The Synology DSM client part is based on ExtJS 3.4 library <br>
 
 Below is the location of each part of the DSM client framework :<br> 
-
-# DSM client part
 
 | DSM client part | Location on NAS |
 |----------|:-------------:|
@@ -20,5 +28,3 @@ Usage of ExtJS in DSM : https://github.com/SynoCommunity/spksrc/tree/master/spk/
 Usage of ExtJS + API in DSM : https://github.com/Rutorai/syno-library/wiki <br>
 Application written in ExtJS + NodeJS : https://github.com/filebot/filebot-node <br>
 Tentative to API writing : https://github.com/Rutorai/syno-library/tree/develop/package/ <br>
-SimpleExtJSApp source : https://github.com/DigitalBox98/spksrc/tree/simpleextjsapp/spk/simpleextjsapp/src/app<br>
-(simpleextjsapp.js)
