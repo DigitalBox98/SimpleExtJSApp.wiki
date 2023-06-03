@@ -3,7 +3,7 @@
 The SimpleExtJSApp source code is available at :
 https://github.com/DigitalBox98/spksrc/tree/simpleextjsapp/spk/simpleextjsapp/src/app/simpleextjsapp.js<br>
 
-In the "app" folder contains all other files (config, cgi, etc) :
+The "app" folder contains all other files (config, cgi, etc) :
 https://github.com/DigitalBox98/spksrc/tree/simpleextjsapp/spk/simpleextjsapp/src/app/<br>
 
 # DSM client dependencies
