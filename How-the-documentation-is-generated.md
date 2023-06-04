@@ -69,5 +69,8 @@ var myStore = new Ext.data.ArrayStore({
  * <pre><code>
 */
 ```
+
+Documentation generated : 
+
 ![image](https://github.com/DigitalBox98/SimpleExtJSApp/assets/57635141/991e1f1d-2538-406b-9f0c-a3cb6b4d9cc2)
 
