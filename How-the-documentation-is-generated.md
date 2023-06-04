@@ -20,7 +20,9 @@ The steps to enrich the API documentation is as below :
 
 That's it ! <br>
 
-Below is an example of comments added which will be used during the documentation generation (from syno/scripts/ext-3.4/ux/ux-all.js) : <br>
+Below are examples of comments added which will be used during the documentation generation : <br>
+
+From syno/scripts/ext-3.4/ux/ux-all.js : 
 
 ```javascript
 /**
@@ -30,3 +32,42 @@ Below is an example of comments added which will be used during the documentatio
  * @xtype syno_button
  *
  */
+
+```
+
+From syno/scripts/ext-3.4/src/data/Store.js : 
+
+```javascript
+/**
+ * @class Ext.data.Store
+ * @extends Ext.util.Observable
+ * <p>The Store class encapsulates a client side cache of {@link Ext.data.Record Record}
+ * objects which provide input data for Components such as the {@link Ext.grid.GridPanel GridPanel},
+ * the {@link Ext.form.ComboBox ComboBox}, or the {@link Ext.DataView DataView}.</p>
+ * <p><u>Retrieving Data</u></p>
+ * <p>A Store object may access a data object using:<div class="mdetail-params"><ul>
+ * <li>{@link #proxy configured implementation} of {@link Ext.data.DataProxy DataProxy}</li>
+ * <li>{@link #data} to automatically pass in data</li>
+ * <li>{@link #loadData} to manually pass in data</li>
+ * </ul></div></p>
+ * <p><u>Reading Data</u></p>
+ * <p>A Store object has no inherent knowledge of the format of the data object (it could be
+ * an Array, XML, or JSON). A Store object uses an appropriate {@link #reader configured implementation}
+ * of a {@link Ext.data.DataReader DataReader} to create {@link Ext.data.Record Record} instances from the data
+ * object.</p>
+ * <p><u>Store Types</u></p>
+ * <p>There are several implementations of Store available which are customized for use with
+ * a specific DataReader implementation.  Here is an example using an ArrayStore which implicitly
+ * creates a reader commensurate to an Array data object.</p>
+ * <pre><code>
+var myStore = new Ext.data.ArrayStore({
+    fields: ['fullname', 'first'],
+    idIndex: 0 // id for each record will be the first element
+});
+ * </code></pre>
+ * <p>For custom implementations create a basic {@link Ext.data.Store} configured as needed:</p>
+ * <pre><code>
+*/
+```
+![image](https://github.com/DigitalBox98/SimpleExtJSApp/assets/57635141/991e1f1d-2538-406b-9f0c-a3cb6b4d9cc2)
+
