@@ -20,6 +20,8 @@ The steps to enrich the API documentation is as below :
 
 That's it ! <br>
 
+# Examples
+
 Below are examples of comments added which will be used during the documentation generation : <br>
 
 From syno/scripts/ext-3.4/ux/ux-all.js : 
