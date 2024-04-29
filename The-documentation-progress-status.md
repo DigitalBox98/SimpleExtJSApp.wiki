@@ -160,7 +160,7 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.ux.PasswordField |  |
 | SYNO.ux.StorageComboBox |  |
 
-- Apps/Utils part : <br><br>
+- Apps/Utils part (SynoAppsDocs): <br><br>
 
 | Component | Documentation |
 |----------|:-------------:|
