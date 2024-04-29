@@ -4,7 +4,7 @@ The original/commented files are inside the docs/synoextjsdocs-source.tar.gz fil
 JSduck is required to generate the documentation
 
 Install jsduck 2.7.6: 
-- follow the guide on https://github.com/DigitalBox98/SimpleExtJSApp/wiki/How-the-documentation-is-generated/_edit
+- follow the guide on https://gist.github.com/defaye/47aa2ca29b17e8ec6315c0bc3118abcf
 - sudo gem install jsduck
 
 Check install : 
