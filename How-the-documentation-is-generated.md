@@ -3,6 +3,13 @@
 The original/commented files are inside the docs/synoextjsdocs-source.tar.gz file.
 JSduck is required to generate the documentation
 
+Prerequisites : 
+- sudo apt-get install ruby-dev rubygems
+- sudo gem install jsduck
+
+Check install : 
+- jsduck --version
+
 To generate the documentation, the steps are quite simple :
 - tar -xvf synoextjsdocs-source.tar.gz 
 - cd SynoExtJSDocs
