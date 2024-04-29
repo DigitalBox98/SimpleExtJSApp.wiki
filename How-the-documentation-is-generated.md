@@ -15,6 +15,7 @@ To generate the documentation, the steps are quite simple :
 - cd SynoExtJSDocs
 - jsduck syno/ --output docs --welcome=welcome_page.html --guides=guides.json
 
+The documentation is now available in the "docs" folder via the index.html page
 
 # How the documentation is enriched
 
