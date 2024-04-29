@@ -126,7 +126,6 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.SDS.Utils.ActionGroup |  |
 | SYNO.SDS.Utils.EnableCheckGroup |  |
 | SYNO.SDS.Utils.EnableRadioGroup |  |
-| SYNO.SDS.Utils.FileChooser | :ok: |
 | SYNO.SDS.Utils.GroupingView |  |
 | SYNO.SDS.Utils.IconBadge |  |
 | SYNO.SDS.Utils.InnerGroupingView |  |
@@ -161,5 +160,10 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.ux.PasswordField |  |
 | SYNO.ux.StorageComboBox |  |
 
+- Apps/Utils part : <br><br>
+
+| Component | Documentation |
+|----------|:-------------:|
+| SYNO.SDS.Utils.FileChooser | :ok: |
 
 <br>
