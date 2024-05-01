@@ -4,16 +4,19 @@ The original/commented files are inside the docs/synoextjsdocs-source.tar.gz fil
 JSduck is required to generate the documentation
 
 Install jsduck 2.7.6: 
-- follow the guide on https://gist.github.com/defaye/47aa2ca29b17e8ec6315c0bc3118abcf
-- sudo $HOME/.rbenv/versions/2.7.6/bin/gem install jsduck
 
-Check install : 
-- jsduck --version
+    follow the guide on https://gist.github.com/defaye/47aa2ca29b17e8ec6315c0bc3118abcf
+    sudo $HOME/.rbenv/versions/2.7.6/bin/gem install jsduck
 
-To generate the documentation, the steps are quite simple :
-- tar -xvf synoextjsdocs-source.tar.gz 
-- cd SynoExtJSDocs
-- jsduck syno/ --output docs --welcome=welcome_page.html --guides=guides.json
+Check install :
+ 
+    jsduck --version
+
+To generate the documentation, the steps are quite simple : 
+
+    tar -xvf synoextjsdocs-source.tar.gz 
+    cd SynoExtJSDocs
+    jsduck syno/ --output docs --welcome=welcome_page.html --guides=guides.json
 
 The documentation is now available in the "docs" folder via the index.html page
 
