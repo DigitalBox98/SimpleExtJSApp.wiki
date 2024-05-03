@@ -1,3 +1,3 @@
 For that refer to the repo https://github.com/DigitalBox98/SynoAppsDocs
 
-This wiki on this repo gives details on how the documentation is generated
+This <a href="https://github.com/DigitalBox98/SynoAppsDocs/wiki">wiki</a> on this repo gives details on how the documentation is generated
