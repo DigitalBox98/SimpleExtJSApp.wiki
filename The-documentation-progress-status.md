@@ -98,7 +98,7 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.API.JsonStore | :ok: |
 | SYNO.API.QueryAPI |  |
 | SYNO.API.Store | :ok: |
-| SYNO.SDS.AboutWindow |  |
+| SYNO.SDS.AboutWindow | :ok: |
 | SYNO.SDS.AbstractWindow | :ok:  |
 | SYNO.SDS.AppInstance | :ok:  |
 | SYNO.SDS.AppWindow | :ok: |
