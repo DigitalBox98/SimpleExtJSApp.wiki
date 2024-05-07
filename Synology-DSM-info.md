@@ -23,6 +23,7 @@ Below is the location of each part of the DSM client framework :<br>
 
 # ExtJS 3.4 framework info
 Available at : http://cdn.sencha.com/ext/gpl/3.4.1.1/release-notes.html<br>
+API docs : https://cdn.sencha.com/ext/gpl/3.4.1.1/docs/
 
 # Useful links
 
