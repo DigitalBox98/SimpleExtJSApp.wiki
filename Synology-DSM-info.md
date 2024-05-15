@@ -6,7 +6,7 @@ https://github.com/DigitalBox98/spksrc/tree/simpleextjsapp/spk/simpleextjsapp/sr
 The "app" folder contains all other files (config, cgi, etc) :
 https://github.com/DigitalBox98/spksrc/tree/simpleextjsapp/spk/simpleextjsapp/src/app/<br>
 
-The package can be created via <a href="https://github.com/SynoCommunity/spksrc">SPKSRC framework</a>.
+The package is created via <a href="https://github.com/SynoCommunity/spksrc">SPKSRC framework</a>.
 
 # DSM client dependencies
 
