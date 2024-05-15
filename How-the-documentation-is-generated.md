@@ -4,7 +4,7 @@ The original/commented files are inside the docs/synoextjsdocs-source.tar.gz fil
 JSduck is required to generate the documentation
 
 Install jsduck 2.7.6: <br>
-an old version of ruby is required, please follow the guide on https://gist.github.com/defaye/47aa2ca29b17e8ec6315c0bc3118abcf
+<i>an old version of ruby is required, please follow the instructions on https://gist.github.com/defaye/47aa2ca29b17e8ec6315c0bc3118abcf then install jsduck</i>
 
     sudo $HOME/.rbenv/versions/2.7.6/bin/gem install jsduck
 
