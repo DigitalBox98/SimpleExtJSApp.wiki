@@ -6,11 +6,11 @@ JSduck is required to generate the documentation
 Install jsduck 2.7.6: <br>
 <i>an old version of ruby is required, please follow the instructions on https://gist.github.com/defaye/47aa2ca29b17e8ec6315c0bc3118abcf then install jsduck</i>
 
-    sudo $HOME/.rbenv/versions/2.7.6/bin/gem install jsduck
+    sudo $HOME/.rbenv/versions/2.7.6/bin/gem install jsduck -- --with-cflags="-Wno-error=implicit-int -Wno-error=implicit-function-declaration"
 
 Check install :
  
-    jsduck --version
+    $HOME/.rbenv/versions/2.7.6/bin/jsduck --version
 
 To generate the documentation, the steps are quite simple : 
 
