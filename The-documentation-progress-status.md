@@ -116,7 +116,7 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.SDS.FullScreenToolbar |  |
 | SYNO.SDS.IconBadge |  |
 | SYNO.SDS.JSLoader |  |
-| SYNO.SDS.MessageBoxV5 |  |
+| SYNO.SDS.MessageBoxV5 | :ok: |
 | SYNO.SDS.ModalWindow | :ok: |
 | SYNO.SDS.RebootPowerOff.Window |  |
 | SYNO.SDS.SearchResultPanel |  |
