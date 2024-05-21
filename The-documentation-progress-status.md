@@ -38,7 +38,7 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.ux.FleXcroll.grid.HorizontalGridView |  |
 | SYNO.ux.FleXcroll.grid.TreeView |  |
 | SYNO.ux.FloatLayout |  |
-| SYNO.ux.FormPanel (xtype: "syno_formpanel") |  |
+| SYNO.ux.FormPanel (xtype: "syno_formpanel") | :ok: |
 | SYNO.ux.GridPanel (xtype: "syno_gridpanel") |  |
 | SYNO.ux.GroupingView |  |
 | SYNO.ux.HistoryRecorder |  |
