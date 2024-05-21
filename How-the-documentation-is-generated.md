@@ -20,6 +20,11 @@ To generate the documentation, the steps are quite simple :
 
 The documentation is now available in the "docs" folder via the index.html page
 
+# Documentation structure
+
+- synoextjsdocs-source.tar.gz : archive with folder "SynoExtJSDocs" containing the source of the documentation with an empty "docs" folder
+- synoextjsdocs.tar.gz : archive with folder "docs" only containing the documentation generated 
+
 # How the documentation is enriched
 
 The steps to enrich the API documentation is as below : 
