@@ -54,7 +54,7 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.ux.PagingToolbar (xtype: "syno_paging") | :ok: |
 | SYNO.ux.Panel (xtype: "syno_panel") |  |
 | SYNO.ux.Radio (xtype: "syno_radio") | :ok: |
-| SYNO.ux.RadioGroup (xtype: "syno_radio") | :ok: |
+| SYNO.ux.RadioGroup (xtype: "syno_radiogroup") | :ok: |
 | SYNO.ux.ScheduleField (xtype: "syno_schedulefield") |  |
 | SYNO.ux.ScheduleSelector |  |
 | SYNO.ux.ScheduleTable |  |
@@ -64,7 +64,6 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.ux.SliderField (xtype: "syno_sliderfield") |  |
 | SYNO.ux.SplitButton (xtype: "syno_splitbutton") | :ok: |
 | SYNO.ux.StateButtonGroup (xtype: "syno_statebuttongroup")|  |
-| SYNO.ux.StateButtonGroup |  |
 | SYNO.ux.StatusProxy |  |
 | SYNO.ux.SuperBoxSelect (xtype: "syno_superboxselect") |  |
 | SYNO.ux.SuperBoxSelectItem |  |
