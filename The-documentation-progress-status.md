@@ -39,7 +39,7 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.ux.FleXcroll.grid.TreeView |  |
 | SYNO.ux.FloatLayout |  |
 | SYNO.ux.FormPanel (xtype: "syno_formpanel") | :ok: |
-| SYNO.ux.GridPanel (xtype: "syno_gridpanel") |  |
+| SYNO.ux.GridPanel (xtype: "syno_gridpanel") | :ok: |
 | SYNO.ux.GroupingView |  |
 | SYNO.ux.HistoryRecorder |  |
 | SYNO.ux.HorizontalGridPanel (xtype: "syno_h_gridpanel") |  |
@@ -51,8 +51,7 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.ux.NumberField (xtype: "syno_numberfield") | :ok: |
 | SYNO.ux.OperatableListView |  |
 | SYNO.ux.PageLessToolbar (xtype: "syno_pageless") |  |
-| SYNO.ux.PagingToolbar (xtype: "syno_paging") |  |
-| SYNO.ux.PagingToolbar (xtype: "syno_paging") |  |
+| SYNO.ux.PagingToolbar (xtype: "syno_paging") | :ok: |
 | SYNO.ux.Panel (xtype: "syno_panel") |  |
 | SYNO.ux.Radio (xtype: "syno_radio") | :ok: |
 | SYNO.ux.RadioGroup (xtype: "syno_radio") | :ok: |
@@ -71,13 +70,13 @@ The below status indicates the documentation is accessible for a DSM GUI compone
 | SYNO.ux.SuperBoxSelectItem |  |
 | SYNO.ux.Switch (xtype: "syno_switch") | :ok: |
 | SYNO.ux.SwitchColumn (xtype: "syno_swtichcolumn") |  |
-| SYNO.ux.TabPanel (xtype: "syno_tabpanel") |  |
+| SYNO.ux.TabPanel (xtype: "syno_tabpanel") | :ok: |
 | SYNO.ux.TextArea (xtype: "syno_textarea") | :ok: |
 | SYNO.ux.TextField (xtype: "syno_textfield") | :ok: |
 | SYNO.ux.TextFilter (xtype: "syno_textfilter") | :ok: |
 | SYNO.ux.TimeField (xtype: "syno_timefield") | :ok: |
 | SYNO.ux.TimePickerField (xtype: "syno_timepickerfield") |  |
-| SYNO.ux.Toolbar (xtype: "syno_toolbar") |  |
+| SYNO.ux.Toolbar (xtype: "syno_toolbar") | :ok: |
 | SYNO.ux.TreePanel |  |
 | SYNO.ux.TriModeCheckbox |  |
 | SYNO.ux.WhiteQuickTip |  |
