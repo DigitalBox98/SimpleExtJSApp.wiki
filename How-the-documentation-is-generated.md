@@ -15,6 +15,7 @@ Check install :
 To generate the documentation, the steps are quite simple : 
 
     cd doc-src
+    mkdir -p /tmp/docbuild/docs
     jsduck syno/ --output /tmp/docbuild/docs --welcome=welcome_page.html --guides=guides.json
 
 The documentation is now available in the "/tmp/docbuild/docs" folder via the index.html page
