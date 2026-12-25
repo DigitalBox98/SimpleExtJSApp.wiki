@@ -32,7 +32,7 @@ The documentation is now generated and archived in synoextjsdocs.tar.gz
 The steps to enrich the API documentation is as below : 
 - If possible, before enriching the documentation, the SimpleExtJSApp application will be updated to contain the additional GUI component
 - Add comments for the desired DSM component in the corresponding source file in the "doc-src/syno" directory 
-- Identify if this component extends from ExtJS 3.4 component 
+- Check whether this component extends an ExtJS 3.4 component
 - If so, copy the corresponding ExtJS 3.4 source file from the "src/" directory of the ExtJS 3.4.1 distribution (not included in this repository) to the "doc-src/syno/scripts/ext-3.4/src/" directory, keeping the same directory structure
 - Follow the next steps described in "how the documentation is generated"
 - Commit both the sources in "doc-src/" and the updated "docs/synoextjsdocs.tar.gz"
