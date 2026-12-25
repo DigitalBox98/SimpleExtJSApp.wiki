@@ -20,7 +20,7 @@ To generate the documentation, the steps are quite simple :
     jsduck syno/ --output /tmp/docbuild/docs --welcome=welcome_page.html --guides=guides.json
     tar -czf ../docs/synoextjsdocs.tar.gz -C /tmp/docbuild docs
 
-The documentation is now available in the "/tmp/docbuild/docs" folder via the index.html page
+The documentation is now generated and archived in synoextjsdocs.tar.gz 
 
 # Documentation structure
 
