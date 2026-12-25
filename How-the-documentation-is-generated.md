@@ -21,8 +21,8 @@ The documentation is now available in the "/tmp/docbuild/docs" folder via the in
 
 # Documentation structure
 
-- synoextjsdocs-source.tar.gz : archive with folder "SynoExtJSDocs" containing the source of the documentation with an empty "docs" folder
-- synoextjsdocs.tar.gz : archive with folder "docs" only containing the documentation generated 
+- `doc-src/` : folder containing the source of the documentation (`syno/`, `guides/`, `guides.json`, `welcome_page.html`), not included in the release archive
+- `docs/synoextjsdocs.tar.gz` : archive with folder "docs" only containing the documentation generated
 
 # How the documentation is enriched
 
