@@ -1,6 +1,6 @@
 # Initial creation
 
-The original/commented files are inside the docs/synoextjsdocs-source.tar.gz file.
+The original/commented files are in the `doc-src` directory.
 JSduck is required to generate the documentation
 
 Install jsduck 2.7.6: <br>
@@ -14,11 +14,10 @@ Check install :
 
 To generate the documentation, the steps are quite simple : 
 
-    tar -xvf synoextjsdocs-source.tar.gz 
-    cd SynoExtJSDocs
-    jsduck syno/ --output docs --welcome=welcome_page.html --guides=guides.json
+    cd doc-src
+    jsduck syno/ --output /tmp/docbuild/docs --welcome=welcome_page.html --guides=guides.json
 
-The documentation is now available in the "docs" folder via the index.html page
+The documentation is now available in the "/tmp/docbuild/docs" folder via the index.html page
 
 # Documentation structure
 
