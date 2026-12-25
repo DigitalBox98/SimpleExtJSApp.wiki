@@ -36,6 +36,17 @@ The steps to enrich the API documentation is as below :
 
 That's it ! <br>
 
+> **Note about ExtJS 3.4.1**
+> The ExtJS 3.4.1 distribution is no longer included in the repository nor in the releases after v0.74. It is only needed to copy a new parent class. You can extract it from the v0.74 tag:
+>
+> ```
+> git fetch --tags
+> mkdir -p ~/ext-3.4.1
+> git show v0.74:docs/synoextjsdocs-source.tar.gz | tar -xz -C ~/ext-3.4.1 --strip-components=2 --exclude='._*' SynoExtJSDocs/ext-3.4.1
+> ```
+>
+> The parent classes are then in `~/ext-3.4.1/src/`.
+
 # Examples
 
 Below are examples of comments added which will be used during the documentation generation : <br>
