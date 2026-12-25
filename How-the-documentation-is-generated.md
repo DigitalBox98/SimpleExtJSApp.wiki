@@ -22,6 +22,36 @@ To generate the documentation, the steps are quite simple :
 
 The documentation is now generated and archived in synoextjsdocs.tar.gz 
 
+# How JSDuck builds a component page: the SYNO.ux.Button example
+
+JSDuck reads all the files in `syno/` and merges their `/** ... */` comments, following the `@extends` tags.
+
+The Synology component is documented in `syno/scripts/ext-3.4/ux/ux-all.js`:
+
+```js
+/**
+ * @class SYNO.ux.Button
+ * @extends Ext.Button
+ * Simple Button class
+ * @xtype syno_button
+ */
+```
+
+Its parent is documented in `syno/scripts/ext-3.4/src/widgets/Button.js`:
+
+```js
+/**
+ * @class Ext.Button
+ * @extends Ext.BoxComponent
+ */
+```
+
+The generated `SYNO.ux.Button` page therefore contains its own documentation, plus the members inherited from the whole chain:
+
+`SYNO.ux.Button` → `Ext.Button` → `Ext.BoxComponent` → `Ext.Component` → `Ext.util.Observable`
+
+So only the Synology-specific part needs to be written in `ux-all.js`. If a parent class is not in `syno/`, JSDuck displays a warning and its members are missing.
+
 # Documentation structure
 
 - `doc-src/` : folder containing the source of the documentation (`syno/`, `guides/`, `guides.json`, `welcome_page.html`), not included in the release archive
