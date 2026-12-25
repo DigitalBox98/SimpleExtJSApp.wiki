@@ -17,7 +17,7 @@ To generate the documentation, the steps are quite simple :
     cd doc-src
     rm -rf /tmp/docbuild
     mkdir -p /tmp/docbuild/docs
-    jsduck syno/ --output /tmp/docbuild/docs --welcome=welcome_page.html --guides=guides.json
+    $HOME/.rbenv/versions/2.7.6/bin/jsduck syno/ --output /tmp/docbuild/docs --welcome=welcome_page.html --guides=guides.json
     tar -czf ../docs/synoextjsdocs.tar.gz -C /tmp/docbuild docs
 
 The documentation is now generated and archived in synoextjsdocs.tar.gz 
